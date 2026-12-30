@@ -136,7 +136,11 @@ ol.overflow:after {
 // h1, h2, h3, h4, h5, h6 {color: #7ee787;}
 body[data-slug^="blog"] .article-title {
   font-family: 'PorSiempreGotica';
-  font-size: 2.05rem;
+  font-size: 2.25rem;
+}
+body[data-slug="blog/index"] h2 {
+  font-family: 'PorSiempreGotica';
+  font-size: 1.75rem;
 }
 .section h3.desc {
   font-family: 'PorSiempreGotica';

@@ -52,12 +52,12 @@ body[data-slug="blog/index"] {
     margin-bottom: 1em;
     break-inside: avoid;
     & > .section {
-      display: block;
+      display: inline-block;
       background-color: var(--cardColor);
       border: 2px solid #d6d6d6;
       border-radius: 6px;
       padding: 10px 20px;
-      margin: auto auto 40px auto;
+      margin: 0 auto 0;
       width: 75%;
       box-shadow: 7pt 7pt rgba(200, 200, 200, 0.6);
       & > .tags,
