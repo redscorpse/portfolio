@@ -84,7 +84,7 @@
     "to-vfile": "^8.0.0",
     "toml": "^3.0.0",
     "unified": "^11.0.4",
-    "unist-util-visit": "^5.0.0",
+    "unist-util-visit": "^5.2.0",
     "vfile": "^6.0.1",
     "workerpool": "^9.1.0",
     "ws": "^8.15.1",
